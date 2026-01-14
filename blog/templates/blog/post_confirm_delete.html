@@ -1,0 +1,16 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+<div class="container py-5 text-center">
+    <div class="card shadow-sm p-5 border-danger">
+        <h2 class="text-danger mb-4">¿Estás seguro de que deseas borrar esta página?</h2>
+        <p class="lead mb-4">Esta acción no se puede deshacer. Se eliminará la publicación: <strong>"{{ object.titulo }}"</strong></p>
+        
+        <form method="POST">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-danger btn-lg px-5">Sí, Borrar definitivamente</button>
+            <a href="{% url 'post_list' %}" class="btn btn-secondary btn-lg px-5">Cancelar</a>
+        </form>
+    </div>
+</div>
+{% endblock %}

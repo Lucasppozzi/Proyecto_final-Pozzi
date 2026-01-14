@@ -1,0 +1,22 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-center mb-4">Nuevo {{ titulo }}</h2>
+        <hr>
+        <form method="POST" class="mt-4">
+            {% csrf_token %}
+            <div class="bg-light p-4 rounded shadow-sm">
+                {{ form.as_p }}
+            </div>
+            <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">Guardar Datos</button>
+            </div>
+        </form>
+        <div class="text-center mt-3">
+            <a href="{% url 'inicio' %}" class="text-muted"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

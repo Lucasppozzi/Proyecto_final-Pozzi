@@ -1,0 +1,12 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a mi Blog Final</h1>
+    <p class="lead">Proyecto desarrollado para el curso de Python en Django.</p>
+    <hr>
+    <div class="mt-4">
+        <a href="{% url 'post_list' %}" class="btn btn-primary btn-lg">Ver Publicaciones (Pages)</a>
+    </div>
+</div>
+{% endblock %}

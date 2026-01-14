@@ -1,0 +1,15 @@
+# Base de datos
+db.sqlite3
+
+# Entorno virtual
+venv/
+env/
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Carpeta de medios (opcional, a veces se prefiere no subir las fotos de prueba)
+media/blog_images/
